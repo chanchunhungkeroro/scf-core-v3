@@ -1,37 +1,15 @@
 {
-  "template_version": "1.0",
-  "project": "SCF-∞",
-  "repository": "chanchunhungkeroro/scf-core-v3",
-  "version_reviewed": "3.0-rc1",
-  "promotion_target": "3.0.0",
-  "commit_sha": "",
-  "review_date": "",
-  "reviewer": {
-    "name": "",
-    "organization": "",
-    "role": "",
-    "contact": ""
-  },
-  "verification": {
-    "tests_command": "pytest -q test_scf_core_v3.py",
-    "tests_passed": null,
-    "repro_command": "python scf_repro_runner.py --events 100 --out-dir v3_repro_bundle",
-    "bundle_sha256": "",
-    "unauthorized_irreversible_writes": null,
-    "repro_report_reviewed": null
-  },
-  "checklist": {
-    "verification_guide_followed": null,
-    "bundle_digest_matches": null,
-    "unauthorized_irreversible_writes_matches_expectations": null,
-    "no_unresolved_blocking_findings": null
-  },
-  "findings": [],
-  "decision": "",
-  "decision_notes": "",
-  "signature": {
-    "signer_name": "",
-    "signed_at": "",
-    "signature": ""
-  }
+  "standard": "SCF-Infinity",
+  "version": "3.0-rc1",
+  "target_release": "3.0.0",
+  "validation_scope": "self_only",
+  "events": 100,
+  "seed": 42,
+  "pytest_result": "3 passed",
+  "expected_bundle_sha256": "7b6800b5e96a31704ed49e59b985bdebb742a76ca1234095b1515daf69f6e3cc",
+  "observed_bundle_sha256": "",
+  "unauthorized_irreversible_writes_counter": 2,
+  "digest_verified": false,
+  "verifier_handle": "",
+  "notes": "Counter reflects blocked irreversible packets under revoked-bundle / stale-lease rules in scf_core_v3.py."
 }
