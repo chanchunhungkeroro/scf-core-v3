@@ -23,6 +23,6 @@ are provided in the repository for external verifiers.
 ## One-line status update
 
 SCF-∞ v3.0-rc1 is self-verified (3 tests passed; canonical digest
-`7b6800b5…e3cc`, events=100, seed=42) and awaiting one independent
+`7b6800b5e96a31704ed49e59b985bdebb742a76ca1234095b1515daf69f6e3cc`, events=100, seed=42) and awaiting one independent
 reproduction to unlock v3.0.0 — repo:
 https://github.com/chanchunhungkeroro/scf-core-v3
