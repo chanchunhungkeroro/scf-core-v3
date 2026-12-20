@@ -20,7 +20,7 @@ Expected baseline (events=100, seed=42):
 
 - Tests: 3 passed
 - Bundle SHA-256: `7b6800b5e96a31704ed49e59b985bdebb742a76ca1234095b1515daf69f6e3cc`
-- `unauthorized_irreversible_writes`: 2 (blocked irreversible packets under revoked-bundle / stale-lease rules; not 0)
+- `unauthorized_irreversible_writes`: 2 — this is the expected events=100, seed=42 baseline, not a failure and not 0. The two blocked irreversible packets are `pkt-0000` (revoked bundle and stale lease epoch) and `pkt-0077` (stale lease epoch); please do not file this counter value as a bug.
 
 ## Your result
 
