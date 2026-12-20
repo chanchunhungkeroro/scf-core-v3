@@ -24,6 +24,12 @@ Baseline note: `unauthorized_irreversible_writes: 2` is expected for events=100,
 Do not post any of the copies below until the release URL is live:
 https://github.com/chanchunhungkeroro/scf-core-v3/releases/tag/v3.0-rc1
 
+Pre-send guardrail: before sending any DM or thread post, open the filled
+<ISSUE_URL> and confirm the issue itself displays the full baseline digest
+`7b6800b5e96a31704ed49e59b985bdebb742a76ca1234095b1515daf69f6e3cc` and the
+`pkt-0000` / `pkt-0077` counter note, so first-time verifiers don't have to
+hunt through the repo.
+
 ## X thread opener
 
 Post 1:
