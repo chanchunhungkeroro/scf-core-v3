@@ -1,0 +1,9 @@
+{
+  "version": "3.0-rc1",
+  "profile": "core",
+  "max_hop_count": 3,
+  "default_tier": "Tier-B",
+  "fatigue_threshold": 0.75,
+  "revoked_bundles": [],
+  "active_lease_epoch": 1
+}
